@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mascotas - Adopt a Friend</title>
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/view-pets.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Vista de Mascotas</h1>
+    <p>Filtra las mascotas disponibles.</p>
+    <nav class="top-nav">
+      <a href="index.html">Inicio</a>
+      <a class="active" href="mascotas.html">Mascotas</a>
+      <a href="adopcion.html">Adopcion</a>
+      <a href="solicitudes.html">Solicitudes</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card view-pets" id="view-pets">
+      <h2>Mascotas disponibles</h2>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="Todos" type="button">Todos</button>
+        <button class="filter-btn" data-filter="Perro" type="button">Perros</button>
+        <button class="filter-btn" data-filter="Gato" type="button">Gatos</button>
+        <button class="filter-btn" data-filter="Otro" type="button">Otros</button>
+      </div>
+      <div id="pets-grid" class="pets-grid"></div>
+    </section>
+  </main>
+
+  <script src="../js/pets-view.js"></script>
+  <script src="../js/pets-page.js"></script>
+</body>
+</html>

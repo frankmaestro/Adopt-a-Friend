@@ -1,0 +1,113 @@
+:root {
+  --bg: #eef8f6;
+  --card: #ffffff;
+  --text: #1f3733;
+  --primary: #2f8f83;
+  --primary-dark: #246f65;
+  --line: #c7dfdb;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.45;
+}
+
+.hero {
+  text-align: center;
+  padding: 28px 16px;
+  background: linear-gradient(120deg, #d5efe9, #eef8f6);
+  border-bottom: 1px solid var(--line);
+}
+
+.hero h1 {
+  margin-bottom: 6px;
+}
+
+.container {
+  width: min(980px, 92%);
+  margin: 20px auto 28px;
+  display: grid;
+  gap: 16px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.card h2 {
+  margin-bottom: 12px;
+  font-size: 1.15rem;
+}
+
+.menu-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.menu-link {
+  display: block;
+  text-decoration: none;
+  color: var(--text);
+  background: #f9fdfc;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.menu-link:hover {
+  border-color: var(--primary);
+  color: var(--primary-dark);
+}
+
+.top-nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.top-nav a {
+  text-decoration: none;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 10px;
+  color: var(--text);
+  background: #fff;
+}
+
+.top-nav a:hover {
+  border-color: var(--primary);
+}
+
+.top-nav a.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px;
+}

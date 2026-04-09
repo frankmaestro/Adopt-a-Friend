@@ -1,0 +1,17 @@
+.adoption-form {
+  display: grid;
+  gap: 8px;
+}
+
+.adoption-form button[type='submit'] {
+  border: none;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #fff;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.adoption-form button[type='submit']:hover {
+  background: var(--primary-dark);
+}

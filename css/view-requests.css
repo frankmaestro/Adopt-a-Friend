@@ -1,0 +1,30 @@
+.request-list {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+
+.request-item {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px;
+  background: #f9fdfc;
+}
+
+.empty {
+  color: #52716b;
+}
+
+.clear-btn {
+  border: 1px solid #e7b6b6;
+  background: #fff2f2;
+  color: #7f3131;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #ffdede;
+}

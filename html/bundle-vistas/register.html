@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bundle - Registro</title>
+  <link rel="stylesheet" href="../../bundle/adopt-a-friend-bundle.css" />
+</head>
+<body>
+  <div class="view active" id="view-register">
+    <div class="login-card">
+      <div class="login-logo">🐾</div>
+      <h1>Crear cuenta</h1>
+      <div id="reg-error" class="error-msg" style="display:none"></div>
+      <input class="form-input" id="reg-name" type="text" placeholder="Nombre completo" />
+      <input class="form-input" id="reg-email" type="email" placeholder="Correo Electrónico" />
+      <div class="password-wrap">
+        <input class="form-input" id="reg-pw" type="password" placeholder="Contraseña" />
+        <button class="toggle-pw" type="button" data-target="reg-pw">👁</button>
+      </div>
+      <button class="btn btn-primary" id="register-btn" type="button">Registrarme</button>
+      <a class="btn btn-secondary" href="login.html" style="display:inline-flex;align-items:center;justify-content:center;text-decoration:none">Volver al login</a>
+      <a href="../index.html" style="display:block;margin-top:10px;color:#357f78">Volver al menu</a>
+    </div>
+  </div>
+  <script src="../../js/bundle-auth.js"></script>
+</body>
+</html>

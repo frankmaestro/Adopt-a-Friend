@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adopcion - Adopt a Friend</title>
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/view-adoption.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Vista de Adopcion</h1>
+    <p>Envia una solicitud para adoptar.</p>
+    <nav class="top-nav">
+      <a href="index.html">Inicio</a>
+      <a href="mascotas.html">Mascotas</a>
+      <a class="active" href="adopcion.html">Adopcion</a>
+      <a href="solicitudes.html">Solicitudes</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card view-adoption" id="view-adoption">
+      <h2>Formulario de adopcion</h2>
+      <form id="adoption-form" class="adoption-form">
+        <label for="student-name">Nombre completo</label>
+        <input id="student-name" type="text" placeholder="Tu nombre" required />
+
+        <label for="pet-select">Mascota</label>
+        <select id="pet-select" required></select>
+
+        <label for="reason">Por que deseas adoptar?</label>
+        <textarea id="reason" rows="4" placeholder="Escribe tu razon" required></textarea>
+
+        <button type="submit">Guardar solicitud</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/pets-view.js"></script>
+  <script src="../js/requests-view.js"></script>
+  <script src="../js/adoption-view.js"></script>
+  <script src="../js/adoption-page.js"></script>
+</body>
+</html>

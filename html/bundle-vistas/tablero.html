@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bundle - Tablero</title>
+  <link rel="stylesheet" href="../../bundle/adopt-a-friend-bundle.css" />
+</head>
+<body>
+  <div class="view active" id="view-app">
+    <div class="tab-content active" id="tab-board">
+      <div class="content">
+        <div class="board-header-row">
+          <div class="section-title" style="margin-bottom:0">📋 Tablero</div>
+          <button class="btn btn-primary" type="button" style="width:auto;padding:8px 16px;font-size:13px">+ Tarea</button>
+        </div>
+        <div class="kanban-board">
+          <div class="kanban-col">
+            <h3><span class="k-dot" style="background:#ffb74d"></span> Pendiente <span class="k-count">0</span></h3>
+            <div class="kanban-cards"></div>
+          </div>
+          <div class="kanban-col">
+            <h3><span class="k-dot" style="background:#42a5f5"></span> En Revisión <span class="k-count">0</span></h3>
+            <div class="kanban-cards"></div>
+          </div>
+          <div class="kanban-col">
+            <h3><span class="k-dot" style="background:#66bb6a"></span> Aprobado <span class="k-count">0</span></h3>
+            <div class="kanban-cards"></div>
+          </div>
+          <div class="kanban-col">
+            <h3><span class="k-dot" style="background:#ab47bc"></span> Finalizado <span class="k-count">0</span></h3>
+            <div class="kanban-cards"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
